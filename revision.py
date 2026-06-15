@@ -92,3 +92,22 @@
 #     data = f.read()
 #     print(data)
 
+# nums = [1,2,2,3,4,4,5]
+# new_nums = []
+# for val in nums:
+#     if val not in new_nums:
+#         new_nums.append(val)
+# print(new_nums)
+
+text = "programming"
+freq = {}
+for ch in text :
+    if ch in freq :
+        freq[ch] += 1
+    else:
+        freq[ch]= 1
+print(freq)
+high = max(freq.values())
+for ch in freq :
+    if freq[ch] == high :
+        print(ch)
